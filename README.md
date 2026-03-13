@@ -63,7 +63,7 @@ Ensure you have Python 3.8+ installed. All necessary libraries are listed in `re
 3. **Ensure the dataset is available:**
    If `marketing_AB.csv` is not in the `data/` folder, download it from [Kaggle](https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing) and place it inside the `data/` directory. (A script `download_data.py` is included for automated downloading via `kagglehub` if configured).
 
-### Running the Dashboard
+### Running the Dashboard Locally
 
 Launch the interactive Streamlit dashboard by executing:
 
@@ -72,3 +72,17 @@ streamlit run app/dashboard.py
 ```
 
 The app will open automatically in your default internet browser (usually at `http://localhost:8501`). Explore the Data Overview, Hypothesis Testing Results, and final Business Insights via the tabs!
+
+### Deploying to Streamlit Community Cloud
+
+Since this project is hosted on GitHub, deploying it to Streamlit Cloud is incredibly easy and free:
+
+1. **Go to Streamlit Cloud**: Navigate to [share.streamlit.io](https://share.streamlit.io/) and log in with your GitHub account.
+2. **Create a New App**: Click on the **"New app"** button.
+3. **Configure the App**:
+   - **Repository**: Select `JSRSINGH/Marketing_A-B_Testing_Analysis_Dashboard` from the dropdown.
+   - **Branch**: `main`
+   - **Main file path**: Type `app/dashboard.py`
+4. **Deploy**: Click **"Deploy!"**
+
+Streamlit will automatically read your `requirements.txt`, install the dependencies (`pandas`, `streamlit`, `statsmodels`, etc.), load the dataset from the `data/` folder, and host your dashboard on a public URL.
