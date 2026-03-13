@@ -24,6 +24,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown('<div class="main-header">📈 Marketing A/B Testing Analysis Dashboard</div>', unsafe_allow_html=True)
+st.markdown("<p style='text-align: center; color: gray;'>Developed by Siddharth Singh</p>", unsafe_allow_html=True)
 
 @st.cache_data
 def get_clean_data():
@@ -184,5 +185,5 @@ with tab3:
     st.markdown("---")
     st.subheader("4. Expected Revenue Impact")
     rev_impact = calculate_revenue_impact(df, aov=50.0)
-    st.info(f"Assuming a standard Average Order Value (AOV) of **$50** per conversion, applying this Ad campaign to the entire user base of `{len(df):,}` users would generate an estimated **${rev_impact:,.2f}** in incremental top-line revenue compared to the baseline control group performance.")
+    st.info(f"Assuming a standard Average Order Value (AOV) of **$50** per conversion, applying this Ad campaign to the entire user base of **{len(df):,}** users would generate an estimated **${rev_impact:,.2f}** in incremental top-line revenue compared to the baseline control group performance.")
 
